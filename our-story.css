@@ -2,7 +2,7 @@
 .story-section{padding:var(--space-section) 7%}
 .story-page h1,.story-page h2{text-wrap:balance}
 .story-page .story-main h3{margin:0;font-size:var(--type-title);line-height:var(--leading-title)}
-.story-section p{max-width:none;margin:0;font-size:var(--type-body);line-height:var(--leading-body)}
+.story-section p{max-width:none;margin:0;line-height:var(--leading-body)}
 .story-main p+p{margin-top:var(--space-copy)}
 .story-proof>div{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:0 var(--space-copy);min-width:0}
 .story-proof>div+div{border-left:1px solid var(--line)}
@@ -21,7 +21,7 @@
 .story-timeline>li::after{display:none}
 .story-timeline time,.story-timeline .story-year{font:var(--weight-medium) var(--type-title)/var(--leading-title) var(--font-heading);letter-spacing:-.5px}
 .story-main .story-milestone h3{font-size:var(--type-title)}
-.story-milestone p{margin-top:calc(var(--space-card)/2);font-size:var(--type-small);line-height:var(--leading-text)}
+.story-milestone p{margin-top:calc(var(--space-card)/2);line-height:var(--leading-text)}
 .story-heading-split{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-section);align-items:end}
 .story-heading-split>p{max-width:600px}
 .story-experience{display:grid;grid-template-columns:1fr 1.25fr;gap:var(--space-section)}

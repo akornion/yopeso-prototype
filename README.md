@@ -5,6 +5,7 @@ This is the single active repository for the Yopeso grayscale mid-fidelity websi
 - Review site: https://akornion.github.io/yopeso-prototype/
 - Working and release branch: `main`
 - Design and collaboration instructions: [AGENTS.md](AGENTS.md)
+- Typography source of truth: `typography.css` for tokens and rules; the Design library documents their roles and specimens.
 - Approved components and measurements: [Design library](https://akornion.github.io/yopeso-prototype/design-library.html)
 
 ## Preview and review

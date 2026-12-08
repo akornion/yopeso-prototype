@@ -6,16 +6,19 @@
 .company-logos .logo-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 .company-logos .logo-face:nth-child(2){top:100%;bottom:auto;height:100%}
 .company-logos img{width:144px;height:48px;max-width:100%;object-fit:contain;object-position:center;align-self:center}
+.company-logos img[src$="vyda.svg"]{width:72.9px;height:24.3px}
 .company-logos img[src$="permira.svg"]{width:90px;height:30px}
 .company-logos img[src$="imk.svg"]{width:60.06px;height:20.93px}
 .company-logos img[src$="pvolve.svg"]{width:72px;height:22px}
 @media(max-width:1000px){.intro-area>.company-logos{--logo-slots:4;gap:0 17px}.company-logos>img:nth-child(n+5){display:none}}
-@media(max-width:760px){.intro-area>.company-logos{--logo-slots:3;gap:0 14px}.company-logos>img:nth-child(n+4){display:none}}
-@media(max-width:480px){.intro-area>.company-logos{--logo-slots:2}}
+@media(max-width:600px){.intro-area>.company-logos{--logo-slots:3;gap:0 14px}.company-logos>img:nth-child(n+4){display:none}}
+@media(max-width:600px){.company-logos img[src$="vyda.svg"]{width:58.32px;height:19.44px}}
 
 /* Optical alignment follows the wordmark, rather than the asset bounds. */
+.company-logos img[src$="vyda.svg"]{transform:translateY(3px)}
 .company-logos img[src$="permira.svg"]{transform:translateY(-4px)}
 .company-logos img[src$="imk.svg"]{transform:translateY(2px)}
 
 /* Compact symbol uses the same neutral gray as the SVG client marks. */
 .company-logos img[src$="productivity-mark.png"]{width:32px;height:28.8px;filter:brightness(0) invert(46%)}
+@media(max-width:600px){.company-logos img[src$="productivity-mark.png"]{width:28.8px;height:25.92px}}

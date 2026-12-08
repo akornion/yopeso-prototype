@@ -3,7 +3,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/yopeso-icon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<title>Design library · Yopeso</title><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="design-library.css"><body><header><img src="assets/yopeso.svg" alt="Yopeso"><span>Website design library</span></header><main><div class="intro"><div><h1>Tokens &amp;<br>components</h1><p>Design rules from the Yopeso website, with component specimens and measurements at 1512px and 390px.</p></div><div class="corners" aria-hidden="true">
+<title>Design library · Yopeso</title><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="design-library.css?v=ac32821cdd"><body><header><img src="assets/yopeso.svg" alt="Yopeso"><span>Website design library</span></header><main><div class="intro"><div><h1>Tokens &amp;<br>components</h1><p>Design rules from the Yopeso website, with component specimens and measurements at 1512px and 390px.</p></div><div class="corners" aria-hidden="true">
 <div class="corner"><i style="border-top-right-radius:8px"></i>8px</div>
 <div class="corner"><i style="border-top-right-radius:20px"></i>20px</div>
 <div class="corner"><i style="border-top-right-radius:48px"></i>48px</div>
@@ -25,7 +25,7 @@
 <div><div class="swatch" style="background:#fdfdfd"></div><strong>Paper</strong><code>--paper</code><small>#FDFDFD</small></div>
 </div></section>
 <section class="block" id="typography"><h2>Typography</h2><p>Closing route titles share the article-card title role: 22px Manrope Medium, 1.35 line height and −0.5px letter spacing, distinct from 16px body copy.</p>
-<p class="note">Manrope for headings. Archivo Body (16px) for introductions, descriptions and prose. Archivo Small (14px) for helper text, office contact details, result counts and explanatory notes. Closing route titles use the same 22px Manrope title role as article-card titles, distinct from 16px body copy.</p>
+<p class="note">Manrope headings follow their component roles; homepage, internal-page and role-detail H1s use Bold 700. Archivo Body (16px) is used for introductions, descriptions and prose. Archivo Small (14px) is used for helper text, desktop office details, result counts and explanatory notes. Mobile office addresses use 12px Caption and email links use 11px Label. Closing route titles use the 22px Manrope title role, distinct from 16px body copy. Shared type values are defined in typography.css.</p>
 <div class="scroller"><table class="measures"><thead><tr><th>Text style</th><th>Token</th><th>Desktop rule</th><th>Mobile rule</th></tr></thead><tbody>
 <tr><td data-label="Text style"><span style="font:700 72px/1.15 Manrope">Display</span></td><td data-label="Token"><code>--type-display</code></td><td data-label="Desktop rule">clamp(44px,5.1vw,72px)</td><td data-label="Mobile rule">43px</td></tr>
 <tr><td data-label="Text style"><span style="font:500 64px/1.15 Manrope">Contact</span></td><td data-label="Token"><code>--type-contact</code></td><td data-label="Desktop rule">clamp(42px,4.7vw,64px)</td><td data-label="Mobile rule">43px</td></tr>
@@ -33,7 +33,6 @@
 <tr><td data-label="Text style"><span style="font:500 22px/1.15 Manrope">Title</span></td><td data-label="Token"><code>--type-title</code></td><td data-label="Desktop rule">22px</td><td data-label="Mobile rule">22px</td></tr>
 <tr><td data-label="Text style"><span style="font:500 20px/1.15 Manrope">Diagram</span></td><td data-label="Token"><code>--type-diagram</code></td><td data-label="Desktop rule">20px</td><td data-label="Mobile rule">20px</td></tr>
 <tr><td data-label="Text style"><span style="font:400 22px/1.15 Archivo">Quote</span></td><td data-label="Token"><code>--type-quote</code></td><td data-label="Desktop rule">22px</td><td data-label="Mobile rule">22px</td></tr>
-<tr><td data-label="Text style"><span style="font:400 16px/1.15 Archivo">Lead</span></td><td data-label="Token"><code>--type-lead</code></td><td data-label="Desktop rule">16px</td><td data-label="Mobile rule">16px</td></tr>
 <tr><td data-label="Text style"><span style="font:400 16px/1.15 Archivo">Body</span></td><td data-label="Token"><code>--type-body</code></td><td data-label="Desktop rule">16px</td><td data-label="Mobile rule">16px</td></tr>
 <tr><td data-label="Text style"><span style="font:400 14px/1.15 Archivo">Small</span></td><td data-label="Token"><code>--type-small</code></td><td data-label="Desktop rule">14px</td><td data-label="Mobile rule">14px</td></tr>
 <tr><td data-label="Text style"><span style="font:500 14px/1.15 Archivo">Button</span></td><td data-label="Token"><code>--type-button</code></td><td data-label="Desktop rule">14px</td><td data-label="Mobile rule">14px</td></tr>
@@ -50,6 +49,7 @@
 <tr><td data-label="Token">--leading-title</td><td data-label="Desktop">1.35</td><td data-label="Mobile">1.35</td></tr>
 <tr><td data-label="Token">--tracking-display</td><td data-label="Desktop">-3px</td><td data-label="Mobile">-1.9px</td></tr>
 <tr><td data-label="Token">--tracking-section</td><td data-label="Desktop">-1.8px</td><td data-label="Mobile">-1.4px</td></tr>
+<tr><td data-label="Token">--weight-bold</td><td data-label="Desktop">700</td><td data-label="Mobile">700</td></tr>
 <tr><td data-label="Token">--weight-medium</td><td data-label="Desktop">500</td><td data-label="Mobile">500</td></tr>
 <tr><td data-label="Token">--weight-regular</td><td data-label="Desktop">400</td><td data-label="Mobile">400</td></tr>
 <tr><td data-label="Token">--weight-semibold</td><td data-label="Desktop">600</td><td data-label="Mobile">600</td></tr>
@@ -310,7 +310,7 @@
 <dt>Height</dt><dd>149.984px / 175.578px</dd>
 <dt>Top border</dt><dd>1px solid rgb(222, 222, 222)</dd>
 <dt>Grid columns</dt><dd>339.438px 24px / 243.125px 24px</dd>
-</dl><code>.cap-list button</code></details><a href="home-grid.html">View source page ↗</a></div></article>
+</dl><code>.cap-list button</code></details></div></article>
 </div>
 <h3 class="family">Service & company pages</h3><div class="cards">
 <article class="card">

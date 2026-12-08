@@ -33,6 +33,9 @@ This repository, `akornion/yopeso-prototype`, is the single working source and p
 ## Current approved foundations
 
 - Preserve the latest GitHub design, including 16px Archivo body text on desktop and mobile, 14px supporting copy, and the responsive heading roles in `typography.css`.
+- Treat `typography.css` as the source of truth for type roles and shared sizes. Use its tokens instead of adding local pixel values. Keep a local exception only when it changes the rendered hierarchy and document its purpose. Hero and role-detail H1s use weight 700; other headings use the role defined by their component.
+- Paragraphs, role-detail list items and `lab-options` text are sized by a shared rule with `!important`. For a supported paragraph-size exception, set `--paragraph-size` on the component or section; a direct `font-size` declaration will not override it.
+- Keep body copy at 16px and supporting copy at 14px on desktop and mobile. The mobile office address (12px) and email (11px) are intentional compact exceptions. Keep buttons at 14px Archivo Medium.
 - Primary and secondary buttons use 14px Archivo Medium, 48px height and 13px vertical / 24px horizontal padding. Label/icon pairs use a centered 16px gap. Desktop header Contact intentionally retains its compact 13px navigation treatment.
 - `menu-preview.css` and `menu-preview.js` are active shared navigation assets, despite their names. The compact menu applies through 1024px, with a 72px header and no vertical header padding. Older 94px mobile-header specimen measurements are superseded.
 - Keep the independent desktop timeline columns, mobile milestone disclosure and single-page seven-role listing with accessible filters. Do not restore older pagination or menu experiments.

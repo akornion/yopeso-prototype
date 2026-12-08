@@ -29,7 +29,7 @@
   font-variant-numeric: tabular-nums;
 }
 .dl-assessment h3 { font-size: var(--type-diagram); line-height: var(--leading-title); }
-.dl-assessment p { margin: 0; font-size: var(--type-small); line-height: var(--leading-text); }
+.dl-assessment p { margin: 0; line-height: var(--leading-text); }
 .dl-assessment .dl-output { border-left: 1px solid var(--line); padding-left: var(--space-copy); }
 .dl-assessment .dl-output strong { margin-bottom: calc(var(--space-card) / 2); }
 @media(max-width:1100px) {
