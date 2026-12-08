@@ -9,7 +9,5 @@ document.addEventListener('click',event=>{const link=event.target.closest('a[hre
 setViewport(); parent.addEventListener('resize', setViewport);
 const report = () => parent.postMessage({type:'yopeso-reference-height',height:Math.ceil(document.body.getBoundingClientRect().height)},location.origin);
 new ResizeObserver(report).observe(document.body);
-const sections=[...document.querySelectorAll('main section, main>.intro-area')].filter(el=>!el.parentElement.closest('section') && getComputedStyle(el).display!=='none').map((el,i)=>{if(!el.id)el.id='reference-section-'+i;return {id:el.id,label:(el.querySelector('.eyebrow')||el.querySelector('h1,h2,h3'))?.textContent.trim()||(el.classList.contains('intro-area')?'Logo strip and case-study carousel':'Section '+(i+1))}});
-parent.postMessage({type:'yopeso-reference-sections',sections},location.origin);
 window.addEventListener('load',report);document.fonts.ready.then(report);
 })();
