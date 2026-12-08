@@ -18,3 +18,7 @@ Use local edits or a branch for experiments. Commit and push approved work to `m
 Previously, `akornion/yopeso-website` held working source and this repository held a separate review release. Their shared website files matched. Both histories were merged here without changing the approved website design; the local preview server was retained. The former working repository is retained as an archive, not a second publishing destination.
 
 The ChatGPT Sites prototype and earlier local checkout remain historical references. New GitHub design decisions take precedence over those older copies. Onlook sessions must use this repository for future work; existing sessions connected to `yopeso-website` need to switch before further edits.
+
+## Components reference
+
+`/components/` is an unlisted composition reference built from the pre-content-update snapshot `e8e179c`. It contains content sections from all six main pages and seven role-detail pages, stacked with page and section navigation. Navigation headers, heroes and footers are hidden in the listing. Archived styles, assets and scripts live in `components/source/` so future production-page changes do not alter these specimens. The small reference wrapper handles frame sizing and navigation; open an original page separately for its standalone viewport behaviour. Keep this reference out of the website navigation and footer.

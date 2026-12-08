@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="75 75 450 450"><title>ISO 9001 Certified</title><g fill="#666666" fill-rule="evenodd"><circle cx="300" cy="300" r="219" fill="none" stroke="#666666" stroke-width="12"/>
+<defs><clipPath id="caps"><path d="M150 145H450V241H150ZM150 359H450V450H150Z"/></clipPath><clipPath id="meridians"><path d="M150 140H450V188Q300 279 150 188ZM150 412Q300 321 450 412V460H150Z"/></clipPath></defs>
+<g clip-path="url(#caps)" fill="none" stroke="#666666" stroke-width="14">
+<circle cx="300" cy="300" r="138"/><ellipse clip-path="url(#meridians)" cx="300" cy="300" rx="65" ry="138"/><path d="M300 163V233M300 367V437M194 208Q300 259 406 208M194 392Q300 341 406 392"/></g>
+<path d="M149 253H214V259H201V341H214V347H149V341H162V259H149Z
+M316 252L318 282H310C301 265 287 257 270 257C248 257 240 268 258 274C269 278 289 280 304 286C333 296 332 323 313 337C298 349 267 352 242 345Q232 342 229 347H222L221 315H229C239 335 256 343 276 343C298 343 310 330 291 322C276 316 253 315 237 306C211 291 219 266 241 257Q264 247 289 254Q305 259 309 252Z
+M392 252C428 252 451 270 451 300C451 330 427 348 392 348C356 348 332 330 332 300C332 271 355 252 392 252ZM392 257C378 257 372 270 372 300C372 330 378 343 392 343C406 343 411 330 411 300C411 270 406 257 392 257Z"/><path transform="translate(182.001 165.400) rotate(-41.240) translate(-15.0 -21.5)" d="M29 5 Q23 -1 16 0 C-5 0 -5 43 16 43 Q25 44 30 37 L25 30 Q21 35 16 35 C5 35 5 8 16 8 Q21 8 24 12Z"/>
+<path transform="translate(211.423 144.452) rotate(-29.660) translate(-12.5 -21.5)" d="M0 0H25V8H9V17H23V25H9V35H25V43H0Z"/>
+<path transform="translate(247.412 128.899) rotate(-17.085) translate(-16.5 -21.5)" d="M0 0H14Q30 0 30 13Q30 22 21 25L33 43H22L10 26H9V43H0ZM9 8V19H14Q21 19 21 13Q21 8 14 8Z"/>
+<path transform="translate(278.254 122.326) rotate(-6.978) translate(-15.5 -21.5)" d="M0 0H31V8H20V43H11V8H0Z"/>
+<path transform="translate(302.564 121.018) rotate(0.821) translate(-5.0 -21.5)" d="M0 0H10V43H0Z"/>
+<path transform="translate(333.372 124.138) rotate(10.745) translate(-12.5 -21.5)" d="M0 0H25V8H9V18H23V26H9V43H0Z"/>
+<path transform="translate(356.472 130.141) rotate(18.390) translate(-5.0 -21.5)" d="M0 0H10V43H0Z"/>
+<path transform="translate(384.870 142.399) rotate(28.303) translate(-12.5 -21.5)" d="M0 0H25V8H9V17H23V25H9V35H25V43H0Z"/>
+<path transform="translate(417.000 164.531) rotate(40.816) translate(-16.5 -21.5)" d="M0 0H13C40 0 40 43 13 43H0ZM9 8V35H13C28 35 28 8 13 8Z"/>
+<path transform="translate(231.000 467.332) rotate(22.409) translate(-16.5 -21.5)" d="M3 40Q14 28 17 24Q0 29 0 14C0 -6 34 -6 33 14Q32 27 14 44ZM16 7C7 7 7 20 16 20C25 20 25 7 16 7Z"/>
+<path transform="translate(277.000 479.533) rotate(7.300) translate(-17.0 -21.5)" d="M17 0C40 0 40 44 17 44C-6 44 -6 0 17 0ZM17 8C7 8 7 36 17 36C27 36 27 8 17 8Z"/>
+<path transform="translate(325.000 479.265) rotate(-7.939) translate(-17.0 -21.5)" d="M17 0C40 0 40 44 17 44C-6 44 -6 0 17 0ZM17 8C7 8 7 36 17 36C27 36 27 8 17 8Z"/>
+<path transform="translate(365.000 468.926) rotate(-21.046) translate(-12.5 -21.5)" d="M2 5L15 0H23V43H13V10L5 13Z"/>
+</g></svg>
