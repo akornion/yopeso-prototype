@@ -26,3 +26,24 @@ new MutationObserver(() => {
   }
 }).observe(toggle, { attributes: true, attributeFilter: ['aria-expanded'] });
 if (new URLSearchParams(location.search).has('menu') && menuViewport.matches) toggle.click();
+
+// Keep each desktop pointer centred beneath its own disclosure trigger.
+function positionMenuPointers() {
+  if (menuViewport.matches) return;
+  disclosures.forEach(group => {
+    const trigger = group.querySelector('.nav-disclosure-toggle');
+    const panel = group.querySelector('.nav-submenu');
+    if (trigger.getAttribute('aria-expanded') !== 'true') return;
+    const target = trigger.getBoundingClientRect();
+    if (panel.id === 'offers-submenu') {
+      const container = panel.offsetParent.getBoundingClientRect();
+      panel.style.setProperty('--offers-menu-top', `${target.bottom - container.top + 12}px`);
+    }
+    const surface = panel.getBoundingClientRect();
+    panel.style.setProperty('--menu-pointer-x', `${target.left + target.width / 2 - surface.left}px`);
+  });
+}
+const pointerObserver = new MutationObserver(positionMenuPointers);
+disclosures.forEach(group => pointerObserver.observe(group.querySelector('.nav-disclosure-toggle'), {attributes:true, attributeFilter:['aria-expanded']}));
+new ResizeObserver(positionMenuPointers).observe(toggle.closest('header'));
+window.addEventListener('resize', positionMenuPointers);

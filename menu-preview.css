@@ -72,3 +72,40 @@
   }
   #navigation .nav-disclosure-toggle { justify-content: flex-start; gap: 8px; }
 }
+
+/* Document-led navigation, using the existing menu surface and interactions. */
+#navigation .nav-submenu a,
+#navigation .nav-submenu button { white-space: normal; line-height: 1.5; }
+#navigation .nav-group-heading { padding: 8px 14px; margin: 0 0 8px; }
+.nav-offer-columns { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.nav-industry-link { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 8px; }
+@media (min-width:1025px) {
+  #navigation .nav-offers { position: static; }
+  #offers-submenu { left: auto; right: 5%; top: var(--offers-menu-top, calc(100% - 8px)); width: max-content; max-width: 90%; margin-left: auto; padding: 32px; }
+  #methods-submenu { width: 320px; }
+  #navigation .nav-offer-columns { grid-template-columns: repeat(3, max-content); justify-content: start; column-gap: 64px; }
+  #navigation .nav-offer-group { position: relative; }
+  #navigation .nav-offer-group + .nav-offer-group::before { content: ""; position: absolute; top: calc(var(--type-label) * 1.5 + 36px); bottom: 12px; left: -32px; border-left: 1px solid var(--line); pointer-events: none; }
+  #navigation .nav-submenu a, #navigation .nav-submenu button { white-space: nowrap; }
+  #navigation .nav-submenu::before { content: ""; position: absolute; width: 16px; height: 16px; top: -9px; left: var(--menu-pointer-x, 32px); background: var(--paper); border-top: 1px solid var(--line); border-left: 1px solid var(--line); transform: translateX(-50%) rotate(45deg); pointer-events: none; }
+  #navigation .nav-submenu > a,
+  #navigation .nav-submenu > button { position: relative; z-index: 1; }
+  #careers-submenu { left: auto; right: 0; }
+}
+@media (max-width:1024px) {
+  #navigation .nav-offer-columns { grid-template-columns: 1fr; gap: 20px; }
+  #navigation .nav-submenu button { display: flex; align-items: center; padding: 8px 12px; min-height: 44px; font-size: 16px; border: 0; }
+  #navigation .nav-group-heading { padding: 8px 12px; margin-bottom: 4px; }
+  #navigation .nav-industry-link { margin-top: 16px; padding-top: 8px; }
+}
+
+/* Industry route uses the shared tertiary text-link treatment. */
+#navigation .nav-industry-link { display: flex; justify-content: flex-end; padding-top: 24px; }
+#navigation .nav-industry-link .text-link { display: inline-flex; width: auto; min-height: 44px; padding: 8px 0; background: transparent; color: var(--ink); border: 0; border-radius: 0; font-size: var(--type-button); line-height: 1.3rem; gap: var(--button-icon-gap); }
+@media (max-width:1024px) {
+  #navigation .nav-industry-link { justify-content: flex-start; }
+  #navigation .nav-industry-link .text-link { display: flex; justify-content: flex-start; width: 100%; padding: 8px 12px; font-size: 16px; line-height: 1.5; border-radius: 8px; }
+  #navigation .nav-industry-link .text-link .icon { display: none; }
+  #navigation .nav-industry-link .text-link:hover,
+  #navigation .nav-industry-link .text-link:focus-visible { background: var(--ink); color: #fff; text-decoration: none; }
+}
