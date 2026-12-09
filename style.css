@@ -186,11 +186,11 @@ footer{padding:0;background:var(--soft)}
 .footer-locations{background:#fff}
 @media(max-width:760px){.intro-area>.hero{padding:28px 6% 30px}.intro-area .hero-copy{margin-top:30px}.intro-area .hero .actions{margin-top:30px}.intro-area .hero-invite{margin-top:22px}.capabilities>.button{top:14px}.footer-brand>p{margin-top:12px}}
 
-/* Separate the logo band; tighten copy without moving the hero actions. */
+/* Separate the logo band and keep the hero content rhythm consistent. */
 .intro-area>.company-logos{background:#fff;margin-left:0;margin-right:0;padding-left:7%;padding-right:7%}
-.intro-area .hero-copy{margin-top:calc(clamp(32px,4svh,54px) - 18px)}
-.intro-area .hero .actions{margin-top:calc(clamp(30px,4svh,54px) + 18px)}
-@media(max-width:760px){.intro-area>.company-logos{padding-left:6%;padding-right:6%}.intro-area .hero-copy{margin-top:18px}.intro-area .hero .actions{margin-top:42px}}
+.intro-area .hero-copy{margin-top:24px}
+.intro-area .hero .actions{margin-top:40px}
+@media(max-width:760px){.intro-area>.company-logos{padding-left:6%;padding-right:6%}}
 
 /* Quiet feedback across the full card and a more cohesive footer link group. */
 .case-grid>article{transition:transform 180ms ease,background-color 180ms ease}
@@ -621,10 +621,10 @@ a.footer-location .location-icon img{transition:filter 180ms ease,opacity 180ms 
 /* Keep the longer homepage introduction comfortably readable. */
 .intro-area .hero-copy{max-width:680px}
 
-/* Standalone homepage hero no longer fills a full desktop viewport. */
+/* Compact homepage hero; content sets the floor on narrow screens. */
 .intro-area{min-height:0}
-.intro-area>.hero{flex:none;min-height:828px;padding:80px 7%}
-@media(max-width:760px){.intro-area>.hero{min-height:812px;padding:40px 6% 48px}}
+.intro-area>.hero{flex:none;min-height:600px;padding:40px 7%}
+@media(max-width:760px){.intro-area>.hero{min-height:600px;padding:32px 6%}}
 
 /* Homepage offers: shared typography and an open, aligned three-column layout. */
 .home-offers{padding:var(--space-section) 7%;scroll-margin-top:110px}
@@ -726,13 +726,66 @@ a.footer-location .location-icon img{transition:filter 180ms ease,opacity 180ms 
 /* Offers read across each group, following the applied-example hierarchy. */
 .home-offer-groups{display:block}
 .home-offer-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;grid-row:auto;gap:24px 32px}
-.home-offer-group:last-child{grid-template-columns:repeat(2,minmax(0,1fr))}
 .home-offer-group+.home-offer-group{margin-top:var(--space-content);padding-top:var(--space-content);border-top:1px solid var(--line)}
 .home-offer-group+.home-offer-group::before{display:none}
 .home-offer-group>h3{grid-column:1 / -1;font:600 var(--type-label)/1.5 var(--font-body);letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:0;padding-inline:28px}
 .home-offer h4{font-size:var(--type-title);letter-spacing:-.5px}
 .home-offer p{max-width:none}
-@media(max-width:1024px){.home-offer-group,.home-offer-group:last-child{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:24px}.home-offer .text-link{margin-top:auto}}
-@media(max-width:760px){.home-offer-group,.home-offer-group:last-child{grid-template-columns:1fr;gap:16px}.home-offer-group>h3{padding-inline:24px}}
+@media(max-width:1024px){.home-offer-group{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:24px}.home-offer .text-link{margin-top:auto}}
+@media(max-width:760px){.home-offer-group{grid-template-columns:1fr;gap:16px}.home-offer-group>h3{padding-inline:24px}}
 
 .home-offer-group>h3{padding-inline:0}
+
+/* Accepted left-rail offer composition. Keep desktop cards even and actions low. */
+@media(min-width:1025px){
+ .home-offer-group{grid-template-columns:176px repeat(3,minmax(0,1fr));gap:32px;align-items:stretch}
+ .home-offer-group>h3{grid-column:1;grid-row:1;align-self:start;padding-top:28px}
+ .home-offer-group>.home-offer{grid-row:1;min-height:340px}
+ .home-offer-group>.home-offer:nth-of-type(1){grid-column:2}
+ .home-offer-group>.home-offer:nth-of-type(2){grid-column:3}
+ .home-offer-group>.home-offer:nth-of-type(3){grid-column:4}
+}
+.home-offer .insight-arrow{margin-top:auto}
+@media(min-width:761px) and (max-width:1024px){.home-offer-group>.home-offer{min-height:340px}}
+@media(min-width:481px) and (max-width:760px){.home-offer-group>.home-offer{min-height:241px}}
+@media(max-width:480px){.home-offer-group>.home-offer{min-height:325px}}
+
+/* Home case-study bridge: three equal editorial columns and a shared action baseline. */
+.home-stories{position:relative;padding:var(--space-section) 7%;background:var(--paper)}
+.home-stories::before{content:"";position:absolute;top:0;left:7%;right:7%;border-top:1px solid var(--line)}
+.home-stories-heading{margin-bottom:var(--space-content)}
+.home-story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.home-story{position:relative;min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;cursor:pointer;transition:transform 180ms ease,background-color 180ms ease}
+@media(hover:hover) and (pointer:fine){.home-story:hover{transform:translateY(-3px);background-color:#f7f7f7}}
+.home-story:focus-within{background-color:#f7f7f7}
+@media(prefers-reduced-motion:reduce){.home-story{transition:none}.home-story:hover{transform:none}}
+.home-story-logo{height:72px;display:flex;align-items:center;justify-content:flex-start}
+.home-story-logo img{display:block;max-width:100%;height:auto;max-height:54px;filter:brightness(0) invert(46%);object-fit:contain;object-position:left center}
+.home-story-logo img[src$="imk.svg"]{width:90px}
+.home-story-logo img[src$="permira.svg"]{width:150px}
+.home-story-logo img[src$="pvolve.svg"]{width:115px}
+.home-story-content{display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.home-story h3{margin:0 0 var(--space-card);font:500 var(--type-title)/var(--leading-title) var(--font-heading);letter-spacing:-.5px;text-wrap:pretty}
+@media(min-width:1025px){.home-story h3{min-height:60px}}
+.home-story p{margin:0;color:var(--muted);line-height:var(--leading-body)}
+.home-story-link{margin-top:auto;padding-top:var(--space-actions);text-align:left;white-space:normal;justify-content:flex-start}
+.home-story-link::after{content:"";position:absolute;inset:0;border-radius:20px}
+.home-story-link:focus-visible{outline:none}
+.home-story-link:focus-visible::after{outline:2px solid #525252;outline-offset:5px}
+.home-story:hover .home-story-link{text-decoration:underline;text-underline-offset:5px}
+.home-story-link .icon{flex-shrink:0}
+.home-stories-all{display:flex;margin:var(--space-content) auto 0}
+@media(max-width:1024px){.home-stories{padding-inline:6%}.home-stories::before{left:6%;right:6%}.home-story-grid{gap:24px}}
+@media(max-width:760px){.home-story-grid{grid-template-columns:1fr;gap:var(--space-content)}.home-story-logo{height:64px}.home-story-link{margin-top:0}}
+@media(min-width:1025px){
+ .home-story-grid{gap:var(--space-copy)}
+ .home-story{min-height:440px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px}
+ .home-story-logo{height:60px;align-items:flex-end;margin-bottom:var(--space-actions)}
+ .home-story p{min-height:136px}
+ .home-story-link{border:0;width:auto;padding-top:var(--space-content);align-self:flex-start;text-align:left}
+ .home-stories-all{margin-left:auto;margin-right:auto}
+}
+
+/* Home closing invitation: retain the shared surface with one centered action. */
+.home-next .bos-intro{margin-bottom:0}
+.home-next .button{margin-top:var(--space-actions)}
